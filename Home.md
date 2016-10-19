@@ -1,4 +1,4 @@
-# OpenOutputCache wiki!
+# Settings
 
 ## Page Settings 
 
