@@ -15,3 +15,6 @@
 * Server Cache & Client Cache with Server Check If Modified **+ browser cache with expiry delay**
 * Cache-Control:public, max-age=[Expire Delay]
 * Vary : Cookie
+
+
+[More info about http caching](https://developers.google.com/web/fundamentals/performance/optimizing-content-efficiency/http-caching?hl=en)
