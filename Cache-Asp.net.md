@@ -21,7 +21,8 @@ IIS pipeline is a state machine with the following states:
 
 ### ResolveRequestCache
 
-1. cachable  conditions :
+1. cachable  conditions :+1: 
+
 * ContentType : text/html
 * not Authenticated
 * not POST request
@@ -30,17 +31,20 @@ IIS pipeline is a state machine with the following states:
 * is there a caching provider defined for the page
 
 2. What define the unic cache key
+
 * Vary by Browser ?
 * Vary query parameters (includes / excludes)
 * Calculate a cache key
 
 3. Cache available
+
 * if cache expired, delete cache page, goto 4. cache not available
 * if page cached par browser and send If-Modified-Since and If-None-Match , if cache not cached , send 304 to browser with no content
 * if cache available and not expired, send cached page to browser
 * return the response and abort the IIS pipeline
 
 4. Cache not availabel
+
 * create a ResponseFilter to capture the output of the page
 
 
