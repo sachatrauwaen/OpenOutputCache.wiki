@@ -21,7 +21,7 @@ IIS pipeline is a state machine with the following states:
 
 ### ResolveRequestCache
 
-1. cachable  conditions :+1:  
+1. cachable  conditions :
 
 * ContentType : text/html
 * not Authenticated
