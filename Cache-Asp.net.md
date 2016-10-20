@@ -56,12 +56,12 @@ IIS pipeline is a state machine with the following states:
 * .attrib.resources file : page meta data
 
 #### Content of .attrib.resources file
-expiration date time
-current date time
-raw url
-path and query
-browser
-raw cache key
-tabid
-absolute url
+* expiration date time
+* current date time
+* raw url
+* path and query
+* browser
+* raw cache key
+* tabid
+* absolute url
 
